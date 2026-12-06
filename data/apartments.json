@@ -12,25 +12,19 @@
     "remarks": "有班车，包取暖，宠物友好，可养狗和猫",
     "images": [
       {
-        "url": "https://picsum.photos/seed/apt001a/800/600",
-        "title": "客厅"
-      },
-      {
-        "url": "https://picsum.photos/seed/apt001b/800/600",
-        "title": "卧室"
+        "url": "https://house-1353336237.cos.ap-beijing.myqcloud.com/apartments/朝阳区_百思特公寓/images/1796220315140-uirsw4q811t.jpg",
+        "title": "主卧"
       }
     ],
     "videos": [
       {
-        "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-        "title": "公寓实拍",
-        "description": "本视频为实地拍摄，展示一居室户型从进门到卧室、卫生间的全貌，约 2 分钟。",
+        "url": "https://house-1353336237.cos.ap-beijing.myqcloud.com/apartments/朝阳区_百思特公寓/videos/1796220529753-idcadmba0w.mp4",
+        "title": "视频1",
+        "description": "",
         "layoutType": "开间",
         "price": 0
       }
-    ],
-    "lat": 39.864212,
-    "lng": 116.52087
+    ]
   },
   {
     "id": "APT0002",

@@ -70,7 +70,6 @@
           longitude="{{longitude}}"
           scale="{{scale}}"
           markers="{{markers}}"
-          show-location
         />
       </view>
     </view>

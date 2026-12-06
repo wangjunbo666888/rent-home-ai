@@ -68,5 +68,19 @@
     "wxTransactionId": null,
     "orderId": "ORD000002",
     "payer": "客户"
+  },
+  {
+    "id": "SUB000006",
+    "userId": "U0001",
+    "plan": "month",
+    "amount": 2900,
+    "payStatus": "paid",
+    "paidAt": "2026-12-02T14:43:29.943Z",
+    "startAt": "2026-12-02T14:43:29.943Z",
+    "expireAt": "2027-01-01T14:43:29.943Z",
+    "createdAt": "2026-12-02T14:43:21.606Z",
+    "wxTransactionId": null,
+    "orderId": "ORD000001",
+    "payer": "客户"
   }
 ]
